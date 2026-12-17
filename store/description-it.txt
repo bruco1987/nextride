@@ -1,0 +1,15 @@
+Next Ride mette davanti ai tuoi occhi il prossimo bus, tram, metro o treno, così vai alla fermata a testa alta.
+
+Si apre dal menu degli occhiali e parte da solo: prima la fermata dove sei (o quella del tuo tragitto), con le prossime partenze, i ritardi in tempo reale e un grande conto alla rovescia ESCI TRA che conta già il tratto a piedi fino alla fermata. ESCI ORA vuol dire: esci adesso.
+
+- Fermata più vicina dalla posizione del telefono, o le tue fermate scelte per nome.
+- Tragitto: segna la fermata di casa e quella del lavoro; al mattino prima casa, al pomeriggio prima lavoro.
+- Filtro per linea e direzione, tempo a piedi personalizzato.
+- Ritardi in tempo reale (+3), soppressioni e avvisi di servizio dove l'azienda li pubblica.
+- Funziona anche offline: restano le ultime partenze con l'ora dell'ultimo aggiornamento.
+- Scorri sulla stanghetta o sull'anello = fermata successiva, tocco = aggiorna, doppio tocco = esci.
+- Italiano e inglese, ora e unità di misura locali.
+
+Dati, copertura e aggiornamento: le partenze arrivano da Transitous (transitous.org), servizio comunitario gratuito basato sui dati aperti GTFS / GTFS-RT di centinaia di aziende. Copertura mondiale ma non uniforme: gran parte dell'Europa, Nord America e molte altre città. Tempo reale solo dove l'azienda lo fornisce; altrimenti si vede l'orario, segnato con ○. Aggiornamento ogni 60 secondi con l'app aperta; l'ora dell'ultimo aggiornamento è sempre visibile. Fonti e licenze: transitous.org/sources. Dati mappa © OpenStreetMap contributors.
+
+Privacy: nessun account, nessuna pubblicità, nessun tracciamento. Le fermate restano sul telefono. A Transitous arriva solo la fermata che guardi o, con la posizione attiva, una zona approssimativa intorno a te.

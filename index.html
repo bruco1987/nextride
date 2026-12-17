@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d1420" />
+    <title>Next Ride</title>
+  </head>
+  <body>
+    <main>
+      <header class="hero">
+        <h1><span class="logo">▶</span> Next Ride</h1>
+        <p class="tagline" data-i18n="p.tagline"></p>
+        <p id="conn" class="status"></p>
+      </header>
+
+      <section class="card">
+        <div class="lens" id="lens">
+          <pre id="l-top" class="l-top"></pre>
+          <canvas id="l-pic" class="l-pic"></canvas>
+          <pre id="l-list" class="l-list"></pre>
+          <pre id="l-leave" class="l-leave"></pre>
+          <pre id="l-bottom" class="l-bottom"></pre>
+        </div>
+        <div id="peek-btns" class="peek-btns" hidden>
+          <button data-in="previous">▲</button><button data-in="next">▼</button><button data-in="tap">tap</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2 data-i18n="p.stops"></h2>
+        <p id="stops-empty" class="note" data-i18n="p.stops.empty"></p>
+        <div id="stops"></div>
+        <form id="search-form" class="search">
+          <input id="search" type="search" autocomplete="off" />
+          <button type="submit" class="primary" data-i18n="p.search.btn"></button>
+        </form>
+        <p id="search-msg" class="note"></p>
+        <ul id="results" class="results"></ul>
+        <h3 id="nearby-title" data-i18n="p.nearby"></h3>
+        <ul id="nearby" class="results"></ul>
+      </section>
+
+      <section class="card">
+        <label class="row"><span data-i18n="p.location"></span><input id="useloc" type="checkbox" /></label>
+        <label class="row"><span data-i18n="p.lang"></span>
+          <select id="lang"><option value="auto" data-i18n="p.auto"></option><option value="en">English</option><option value="it">Italiano</option></select>
+        </label>
+      </section>
+
+      <section class="card">
+        <h2 data-i18n="p.how"></h2>
+        <ol class="steps"><li data-i18n="p.how1"></li><li data-i18n="p.how2"></li><li data-i18n="p.how3"></li><li data-i18n="p.how4"></li></ol>
+      </section>
+
+      <section class="card">
+        <h2 data-i18n="p.data"></h2>
+        <p class="note" data-i18n="p.data1"></p>
+        <p class="note" data-i18n="p.data2"></p>
+        <p class="note" data-i18n="p.data3"></p>
+        <p class="note"><a href="https://transitous.org/sources/" target="_blank" rel="noopener" data-i18n="p.data.link"></a> · <a href="https://transitous.org" target="_blank" rel="noopener">transitous.org</a> · © OpenStreetMap contributors</p>
+        <p class="note" data-i18n="p.privacy"></p>
+      </section>
+
+      <footer>Yessey · <span id="version"></span></footer>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

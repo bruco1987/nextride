@@ -1,0 +1,15 @@
+Next Ride puts your next bus, tram, metro or train in front of your eyes, so you can walk to the stop with your head up.
+
+Open it from the glasses menu and it starts by itself: the stop you are at (or your commute stop) comes first, with the next departures, real-time delays and a big LEAVE IN countdown that already counts your walk to the stop. GO NOW means: walk out now.
+
+- Nearest stop from your phone's location, or your own stops picked by name.
+- Commute: mark a home stop and a work stop; mornings show home first, afternoons work first.
+- Filter by line and direction, set your walking time.
+- Real-time delays (+3), cancellations and service alerts where the operator publishes them.
+- Works offline: the last departures stay on screen with the time of the last update.
+- Scroll on the temple or ring = next stop, tap = refresh, double tap = exit.
+- English and Italian, local time and distance units.
+
+Data, coverage and freshness: departures come from Transitous (transitous.org), a free community service built on open GTFS / GTFS-RT data from hundreds of operators. Coverage is worldwide but uneven: most of Europe, North America and many other cities. Real-time data only where the operator provides it; otherwise the timetable is shown and marked with ○. Data is refreshed every 60 seconds while the app is open; the time of the last update is always shown. Sources and licences: transitous.org/sources. Map data © OpenStreetMap contributors.
+
+Privacy: no account, no ads, no tracking. Your stops stay on your phone. Only the stop you look at, or an approximate area around you when location is on, is sent to Transitous to get departures.

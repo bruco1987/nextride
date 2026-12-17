@@ -1,0 +1,25 @@
+{
+  "package_id": "com.yessey.nextride",
+  "edition": "202601",
+  "name": "Next Ride",
+  "version": "0.1.0",
+  "min_sdk_version": "0.0.16",
+  "entrypoint": "index.html",
+  "permissions": [
+    {
+      "name": "network",
+      "desc": "Downloads departures, delays and service alerts from the free Transitous public transport API (api.transitous.org).",
+      "whitelist": [
+        "https://api.transitous.org"
+      ]
+    },
+    {
+      "name": "location",
+      "desc": "Optional: finds the public transport stop nearest to you and puts your closest saved stop first. The position is never stored or shared, only an approximate area is sent to Transitous to look up stops."
+    }
+  ],
+  "supported_languages": [
+    "en",
+    "it"
+  ]
+}
